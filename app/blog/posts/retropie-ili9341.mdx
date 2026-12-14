@@ -4,17 +4,21 @@ publishedAt: "2026-12-03"
 summary: "A guide on how you can use an SPI display and a GPIO controller to build a Raspberry Pi handheld."
 ---
 
-## Important note
+<BlogImage src="/images/retropie-ili9341-cyberdeck.JPG" alt="Raspberry Pi Zero 2 W build with ILI9341 display and GPIO buttons" >
+    Raspberry Pi Zero 2 W build with ILI9341 display and GPIO buttons
+</BlogImage>
+
+## Note
 
 This post was written on 2025-03-10 for my old blog, "ByteBase."
 
-I have added it to this site today.
+I have added it to this updated site today.
 
 ## Intro
 
 A few weeks ago, I had the idea to build my own Raspberry Pi Zero 2 W-powered cyber deck. After completing it, I wanted to go one step further and turn it into a retro gaming handheld via RetroPie. Here is a complete guide on how I was able to accomplish this using an ILI9341 SPI LCD and a couple of GPIO push buttons.
 
-[Images](#images)
+[Image Gallery](#image-gallery)
 
 ## Preparation
 
@@ -29,10 +33,17 @@ You can follow this guide even if you are using a different SPI LCD or Raspberry
 ### Wiring
 Most Raspberry Pi models have roughly the same GPIO pins. You can find a diagram [here](https://pinout.xyz/).
 
-Here is the wiring diagram for my ili9341 SPI display.
-| GND | VCC | SCK | MISO | MOSI | CS | DC | RST | LED |
-| - | - | - | - | - | - | - | - | - |
-| GND | 3.3V | SCLK (0) | MISO (0) | MOSI (0) | CE (0) | 24 | 25 | 3.3V |
+Here is the wiring diagram for my ili9341 SPI display:
+
+GND -> GND
+VCC -> 3.3V
+SCK -> SCLK (0)
+MISO -> MISO (0)
+MOSI -> MOSI(0)
+CS -> CE (0)
+DC -> 24
+RST -> 25
+LED -> 3.3V
 
 You can connect the push buttons to any available GPIO pins on your Raspberry Pi. Make sure you remember which ones.
 
@@ -77,8 +88,28 @@ You should now have a minimal, working Raspberry Pi-powered retro gaming device.
 ### RetroPie Theme
 Most SPI displays, like the ILI9341, are very small and have low resolutions. [GBZ35](https://github.com/rxbrad/es-theme-gbz35) is a RetroPie theme that makes it easier to navigate and use RetroPie by optimizing the UI for 3.5" screens. It can be installed via the theme browser in the RetroPie settings.
 
-## Images
+<BlogImage src="/images/retropie-ili9341-gbz35.JPG" alt="GBZ35 Emulation Station theme" >
+    GBZ35 Emulation Station theme
+</BlogImage>
 
-![terminal](https://bytebase.pages.dev/images/retropie-ili9341-terminal.JPG)
-![emulation station](https://bytebase.pages.dev/images/retropie-ili9341-emulation-station.JPG)
-![doom](https://bytebase.pages.dev/images/retropie-ili9341-doom.JPG)
+## Image Gallery
+
+<BlogImage src="/images/retropie-ili9341-doom.JPG" alt="DOOM" >
+    DOOM
+</BlogImage>
+
+<BlogImage src="/images/retropie-ili9341-mario64.JPG" alt="Super Mario 64" >
+    Super Mario 64
+</BlogImage>
+
+<BlogImage src="/images/retropie-ili9341-matrix.JPG" alt="The Matrix screensaver" >
+    The Matrix screensaver
+</BlogImage>
+
+<BlogImage src="/images/retropie-ili9341-terminal.JPG" alt="Debian terminal" >
+    Debian terminal
+</BlogImage>
+
+<BlogImage src="/images/retropie-ili9341-neofetch.JPG" alt="Raspberry Pi OS Neofetch" >
+    Raspberry Pi OS Neofetch
+</BlogImage>
